@@ -18,7 +18,7 @@
 
 ### Aquecimento (Codewars)
 
-- [ ] [Find Count of Most Frequent Item in an Array](https://www.codewars.com/kata/56582133c932d8239900002e)
+- [x] [Find Count of Most Frequent Item in an Array](https://www.codewars.com/kata/56582133c932d8239900002e)
 - [ ] [Character frequency](https://www.codewars.com/kata/53e895e28f9e66a56900011a)
 - [ ] [Simple frequency sort](https://www.codewars.com/kata/5a8d2bf60025e9163c0000bc)
 
